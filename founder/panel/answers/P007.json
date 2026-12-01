@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "Five grand is small, and anything that lets me give back parkade stalls at renewal gets my attention, but I'm not putting a student startup in between my employees and getting home. Nothing here tells me what happens when the ride falls through, and nothing shows me a saving I can take to finance.",
+  "objection": "An employee is stranded downtown at 6 p.m. because the coworker left early or the driver didn't show, and it lands on my desk. It's a brand-new company with no track record, no guaranteed ride home and no stated insurance or liability coverage.",
+  "would_change_my_mind": "A written guaranteed ride home (Savan pays the cab if a ride fails) plus proof of insurance, and a pilot report that ties the rides to how many parkade stalls we can cut at renewal.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

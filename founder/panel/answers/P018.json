@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I can't take a student venture with no named employer customers and no results in front of leadership. The parkade cost going up is a real problem, but nothing here shows me how many stalls this would actually free up.",
+  "objection": "This would be one of their first pilots. Who else is using it, what did it do to their parking demand, and what happens to my employees' rides and my credits if the company folds in six months?",
+  "would_change_my_mind": "A named reference employer of similar size in Calgary or Saskatoon with real numbers on stalls freed or parking costs avoided, plus proof of driver screening and insurance.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

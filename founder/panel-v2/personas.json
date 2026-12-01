@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Ruby",
+  "age": 57,
+  "segment": "HR / people lead at a downtown Calgary company (energy, finance or professional services) pushing return-to-office",
+  "income": 168000,
+  "behaviour": "Budget guardian",
+  "behaviour_how": "Every new line item has to show a cost saving or be cut at the next budget review.",
+  "objection": "A student startup with no customers yet: will it still exist in a year, and who supports it?",
+  "habit": "your team is two people and you have no time to run a new program"
+ },
+ {
+  "id": "P002",
+  "name": "Owen",
+  "age": 37,
+  "segment": "Facilities or workplace manager at a Calgary business-park office with its own free or cheap parking lot",
+  "income": 92000,
+  "behaviour": "ESG reporter",
+  "behaviour_how": "Has to report commute emissions and would value data that makes that easier.",
+  "objection": "We already pay for transit passes or parking; this is one more cost on top",
+  "habit": "your CEO announced a four-day office week and staff pushed back about the commute"
+ },
+ {
+  "id": "P003",
+  "name": "Sam",
+  "age": 42,
+  "segment": "HR / people lead at a downtown Calgary company (energy, finance or professional services) pushing return-to-office",
+  "income": 156000,
+  "behaviour": "Risk and liability averse",
+  "behaviour_how": "Runs anything involving employees in vehicles past legal and insurance before saying yes.",
+  "objection": "Will enough of our employees use it, or will it sit unused like other benefits?",
+  "habit": "you renegotiate your parkade lease next year and the cost per stall has gone up"
+ },
+ {
+  "id": "P004",
+  "name": "Adrian",
+  "age": 57,
+  "segment": "Facilities or workplace manager at a Calgary business-park office with its own free or cheap parking lot",
+  "income": 105000,
+  "behaviour": "Budget guardian",
+  "behaviour_how": "Every new line item has to show a cost saving or be cut at the next budget review.",
+  "objection": "We already pay for transit passes or parking; this is one more cost on top",
+  "habit": "you renegotiate your parkade lease next year and the cost per stall has gone up"
+ },
+ {
+  "id": "P005",
+  "name": "Levi",
+  "age": 46,
+  "segment": "Facilities or workplace manager at a Calgary business-park office with its own free or cheap parking lot",
+  "income": 139000,
+  "behaviour": "Budget guardian",
+  "behaviour_how": "Every new line item has to show a cost saving or be cut at the next budget review.",
+  "objection": "How is this treated for tax: is it a taxable benefit to the employee in Canada?",
+  "habit": "your team is two people and you have no time to run a new program"
+ },
+ {
+  "id": "P006",
+  "name": "Arjun",
+  "age": 48,
+  "segment": "HR or operations manager at a mid-size Saskatoon employer",
+  "income": 97000,
+  "behaviour": "Under return-to-office pressure",
+  "behaviour_how": "Leadership wants more office days and they need perks that make it easier without a fight.",
+  "objection": "Who is liable if an employee gets hurt in a coworker's car or a Savan driver's car?",
+  "habit": "your parking lot is full by 9 a.m. on Tuesdays to Thursdays"
+ },
+ {
+  "id": "P007",
+  "name": "Diego",
+  "age": 47,
+  "segment": "HR / people lead at a downtown Calgary company (energy, finance or professional services) pushing return-to-office",
+  "income": 174000,
+  "behaviour": "Budget guardian",
+  "behaviour_how": "Every new line item has to show a cost saving or be cut at the next budget review.",
+  "objection": "What happens when an employee gets stranded at 6 p.m. and calls HR?",
+  "habit": "you renegotiate your parkade lease next year and the cost per stall has gone up"
+ },
+ {
+  "id": "P008",
+  "name": "Julian",
+  "age": 32,
+  "segment": "Benefits or sustainability lead at a large public-sector or institutional employer (hospital, university, city, Crown corporation)",
+  "income": 135000,
+  "behaviour": "Needs proof first",
+  "behaviour_how": "Wants a named reference customer and real results before putting anything in front of leadership.",
+  "objection": "A student startup with no customers yet: will it still exist in a year, and who supports it?",
+  "habit": "your team is two people and you have no time to run a new program"
+ },
+ {
+  "id": "P009",
+  "name": "Bilal",
+  "age": 60,
+  "segment": "HR or operations manager at a mid-size Saskatoon employer",
+  "income": 94000,
+  "behaviour": "Change-fatigued",
+  "behaviour_how": "Has rolled out three new apps this year and employees ignored two of them.",
+  "objection": "Our parking is already free or paid for; what problem does this actually solve for us?",
+  "habit": "you already subsidize transit passes for staff who ask"
+ },
+ {
+  "id": "P010",
+  "name": "Chloe",
+  "age": 36,
+  "segment": "Facilities or workplace manager at a Calgary business-park office with its own free or cheap parking lot",
+  "income": 107000,
+  "behaviour": "Under return-to-office pressure",
+  "behaviour_how": "Leadership wants more office days and they need perks that make it easier without a fight.",
+  "objection": "Who is liable if an employee gets hurt in a coworker's car or a Savan driver's car?",
+  "habit": "your company publishes an annual sustainability report"
+ },
+ {
+  "id": "P011",
+  "name": "Rohan",
+  "age": 54,
+  "segment": "HR / people lead at a downtown Calgary company (energy, finance or professional services) pushing return-to-office",
+  "income": 106000,
+  "behaviour": "Early adopter",
+  "behaviour_how": "Likes being first with a new benefit and will run a small pilot if it is cheap and easy to stop.",
+  "objection": "We already pay for transit passes or parking; this is one more cost on top",
+  "habit": "you renegotiate your parkade lease next year and the cost per stall has gone up"
+ },
+ {
+  "id": "P012",
+  "name": "Declan",
+  "age": 43,
+  "segment": "HR or operations manager at a mid-size Saskatoon employer",
+  "income": 87000,
+  "behaviour": "Needs proof first",
+  "behaviour_how": "Wants a named reference customer and real results before putting anything in front of leadership.",
+  "objection": "Employee data and privacy: home addresses and daily location in a startup's app",
+  "habit": "you lost two good hires this year who said the commute was too long"
+ },
+ {
+  "id": "P013",
+  "name": "Eli",
+  "age": 33,
+  "segment": "HR / people lead at a downtown Calgary company (energy, finance or professional services) pushing return-to-office",
+  "income": 127000,
+  "behaviour": "ESG reporter",
+  "behaviour_how": "Has to report commute emissions and would value data that makes that easier.",
+  "objection": "Our parking is already free or paid for; what problem does this actually solve for us?",
+  "habit": "you renegotiate your parkade lease next year and the cost per stall has gone up"
+ },
+ {
+  "id": "P014",
+  "name": "Maeve",
+  "age": 44,
+  "segment": "HR / people lead at a downtown Calgary company (energy, finance or professional services) pushing return-to-office",
+  "income": 172000,
+  "behaviour": "Change-fatigued",
+  "behaviour_how": "Has rolled out three new apps this year and employees ignored two of them.",
+  "objection": "Employee data and privacy: home addresses and daily location in a startup's app",
+  "habit": "your benefits budget for next year is already set and anything new needs a business case"
+ },
+ {
+  "id": "P015",
+  "name": "Wes",
+  "age": 32,
+  "segment": "HR / people lead at a downtown Calgary company (energy, finance or professional services) pushing return-to-office",
+  "income": 98000,
+  "behaviour": "Early adopter",
+  "behaviour_how": "Likes being first with a new benefit and will run a small pilot if it is cheap and easy to stop.",
+  "objection": "Will enough of our employees use it, or will it sit unused like other benefits?",
+  "habit": "you already subsidize transit passes for staff who ask"
+ },
+ {
+  "id": "P016",
+  "name": "Anya",
+  "age": 37,
+  "segment": "HR / people lead at a downtown Calgary company (energy, finance or professional services) pushing return-to-office",
+  "income": 147000,
+  "behaviour": "Under return-to-office pressure",
+  "behaviour_how": "Leadership wants more office days and they need perks that make it easier without a fight.",
+  "objection": "We already pay for transit passes or parking; this is one more cost on top",
+  "habit": "you lost two good hires this year who said the commute was too long"
+ },
+ {
+  "id": "P017",
+  "name": "Farah",
+  "age": 34,
+  "segment": "HR or operations manager at a mid-size Saskatoon employer",
+  "income": 96000,
+  "behaviour": "Risk and liability averse",
+  "behaviour_how": "Runs anything involving employees in vehicles past legal and insurance before saying yes.",
+  "objection": "Who is liable if an employee gets hurt in a coworker's car or a Savan driver's car?",
+  "habit": "your company publishes an annual sustainability report"
+ },
+ {
+  "id": "P018",
+  "name": "Ava",
+  "age": 47,
+  "segment": "Benefits or sustainability lead at a large public-sector or institutional employer (hospital, university, city, Crown corporation)",
+  "income": 150000,
+  "behaviour": "Needs proof first",
+  "behaviour_how": "Wants a named reference customer and real results before putting anything in front of leadership.",
+  "objection": "Our parking is already free or paid for; what problem does this actually solve for us?",
+  "habit": "you renegotiate your parkade lease next year and the cost per stall has gone up"
+ },
+ {
+  "id": "P019",
+  "name": "Lucia",
+  "age": 41,
+  "segment": "Facilities or workplace manager at a Calgary business-park office with its own free or cheap parking lot",
+  "income": 85000,
+  "behaviour": "Needs proof first",
+  "behaviour_how": "Wants a named reference customer and real results before putting anything in front of leadership.",
+  "objection": "A student startup with no customers yet: will it still exist in a year, and who supports it?",
+  "habit": "you renegotiate your parkade lease next year and the cost per stall has gone up"
+ },
+ {
+  "id": "P020",
+  "name": "Nico",
+  "age": 51,
+  "segment": "Benefits or sustainability lead at a large public-sector or institutional employer (hospital, university, city, Crown corporation)",
+  "income": 144000,
+  "behaviour": "Risk and liability averse",
+  "behaviour_how": "Runs anything involving employees in vehicles past legal and insurance before saying yes.",
+  "objection": "Will enough of our employees use it, or will it sit unused like other benefits?",
+  "habit": "your parking lot is full by 9 a.m. on Tuesdays to Thursdays"
+ }
+]

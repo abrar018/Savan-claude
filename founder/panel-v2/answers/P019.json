@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The money is small and refundable, which I appreciate, but I can't take a student startup with zero customers to leadership and our legal team. If a carpool goes wrong, it's my name on the recommendation, not theirs.",
+  "objection": "No named reference customer and no real results anywhere. Will this company still exist and be answering the phone in a year, when I'm in the middle of the parkade lease renegotiation?",
+  "would_change_my_mind": "One named Calgary employer I can call who ran the pilot, with their actual ride numbers and a sign-off from their legal or insurance contact.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 14
+}

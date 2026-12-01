@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "We already have a lot and a parkade lease I'm locked into; paying $5 to $10 a trip on top doesn't take a single stall off my bill, so it's pure new spend I'd have to defend at budget review. And I'm not putting $5,000 into a student venture's first pilot without numbers.",
+  "objection": "This is one more cost stacked on parking we already pay for. Unless it lets me cut stalls in the lease renegotiation, I can't show a saving, and an early-stage startup may not be around long enough to matter.",
+  "would_change_my_mind": "Hard math showing that enough staff carpooling lets me drop a set number of parkade stalls next year, with the stall savings bigger than the subsidy spend, plus a smaller pilot (say $1,000) I can cancel any month.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 4,
+  "price_too_expensive": 7
+}

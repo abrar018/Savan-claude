@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "We're in Saskatoon, this is pitched for a Calgary office, and our parking isn't a problem we're trying to solve. I've already pushed three apps on staff this year and two died quietly; I'm not putting my name on a fourth for a student startup.",
+  "objection": "I don't see the problem it fixes for us. Parking is free, people who want transit already get a pass from us, and carpooling with coworkers is something staff can arrange themselves if they want to. Another rollout means more change fatigue for a benefit nobody asked for.",
+  "would_change_my_mind": "Employees actually asking for it, plus a real cost we could cut, like paying for leased parking stalls or needing staff back in the office more, and it being offered in Saskatoon.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 6,
+  "price_too_expensive": 10
+}

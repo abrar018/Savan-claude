@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The commute problem is real for us and pay-per-ride with no minimum is the right shape, but I can't put our employees in cars arranged by a student startup's first pilot without our legal and risk people signing off, and that won't happen this month.",
+  "objection": "If something goes wrong in one of those arranged rides, it's our employees and our name on it. Who screens the drivers, who carries the insurance, and will this company still exist in six months? And finance will ask why we're paying this on top of the transit passes and parking we already cover.",
+  "would_change_my_mind": "Proof of commercial insurance and driver background checks in writing, plus a named Calgary employer already running it, and the option to let employees swap their parking or transit subsidy for this so it isn't a pure added cost.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 13
+}

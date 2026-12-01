@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I'm not handing employees' home addresses and daily location data to a student startup on one of its first pilots, and I'm not rolling out a fourth app this year when people ignored two of the last three. Next year's benefits budget is already set, so this would need a business case I can't make yet.",
+  "objection": "Employee data and privacy: a brand-new student venture holding home addresses and daily movement of our staff, plus liability if something happens in a Savan-arranged ride, and who has vetted those drivers.",
+  "would_change_my_mind": "A clear privacy and security package (Canadian data residency, data processing agreement, deletion terms, insurance and driver screening) reviewed by our legal and IT, plus a reference from another Calgary employer whose staff actually used it.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

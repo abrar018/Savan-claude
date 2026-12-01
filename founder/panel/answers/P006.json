@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The parking problem is real and $5,000 is small enough that I could find it, but I can't take a student startup's first pilot to leadership without knowing who carries the risk when someone gets hurt on the way to work. Nothing here tells me that, so it stalls at legal and insurance before it ever reaches budget.",
+  "objection": "Who is liable if an employee gets hurt in a coworker's car or a Savan driver's car? Is it us, the coworker's personal auto policy, or Savan? And will an early-stage company still be around in six months to stand behind it?",
+  "would_change_my_mind": "A written answer on insurance and liability, showing Savan's commercial coverage for its drivers, confirming carpools sit outside our liability, and that our broker or legal team signs off on, plus a reference from another employer already running it.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 13
+}

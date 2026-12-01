@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Our parkade lease is up next year and stall costs keep rising, so a $1,500 refundable pilot that might show me stalls we can drop is cheap data for that negotiation. I like being first with a new benefit, and with no setup fee and a refund on everything unused, the downside is small.",
+  "objection": "This is a student venture, and if a coworker carpool goes wrong, my name is on the approval. I need our insurance people to actually sign off on the liability summary. And it's still one more commute cost on top of the transit passes and parking we already pay for.",
+  "would_change_my_mind": "If our legal or insurance contact won't sign off on the Alberta liability summary, I don't run it.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 10,
+  "price_too_expensive": 15
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The commute problem is real for us, but this is a student-venture pilot for Calgary offices with no reference customer and no results yet, and I'm in Saskatoon anyway. I can't take an unproven startup that holds employee home addresses and daily locations to my leadership on a promise alone.",
+  "objection": "No named employer has run this yet, and I'd be handing an early-stage student company my staff's home addresses and daily movements. If something goes wrong with privacy or an insurance claim, it's my name on the approval.",
+  "would_change_my_mind": "A named employer of similar size that ran the pilot and will take my call, with real ride numbers and retention results, plus it being offered in Saskatoon.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

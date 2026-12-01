@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "We're pushing people back downtown and the commute is the number one complaint I hear, so a pay-per-completed-trip pilot with no minimum is exactly the kind of cheap, stoppable experiment I like to be first on. I'd start small, probably with a smaller credit pool than $5,000 if they'd let me, and one or two teams.",
+  "objection": "Will enough of our people actually use it, or does it sit there like the transit passes only a handful ask for? And it's a student venture, so I worry about whether drivers show up reliably and whether they'll still exist in six months, plus what happens to unused credit if we stop.",
+  "would_change_my_mind": "If unused credit in the pool isn't refundable when we end the pilot, or if they can't show me driver vetting and insurance, I'd walk.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 13
+}

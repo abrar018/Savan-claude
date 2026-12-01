@@ -1,0 +1,27 @@
+{
+  "business": "Savan: Founding Pilot (coworker carpool, Calgary)",
+  "unit": "completed one-way carpool trip (one passenger)",
+  "price": 1.80,
+  "price_note": "Savan's 20% commission on a full fare of $9.00 (employer $6.00 + employee $3.00). ESTIMATE: the $3.00 employee share is the low end of the brief's $3-$7. The driver receives the other $7.20.",
+  "variable": [
+    {"label": "Card fee on the employee's $3.00, charged per trip (Stripe 2.9% + $0.30)", "cost": 0.39},
+    {"label": "Guaranteed ride home reserve (est.: 3% of evening trips x $30 = 1.5% of all trips x $30)", "cost": 0.45}
+  ],
+  "fixed_monthly": [
+    {"label": "Team labour (unpaid student team, year 1)", "cost": 0},
+    {"label": "Email address (user's figure)", "cost": 20},
+    {"label": "Web hosting ($100/yr, user's figure)", "cost": 8.33},
+    {"label": "Apple Developer Program (US$99/yr, est. C$137/yr)", "cost": 11.42},
+    {"label": "Commercial general liability, $2M (est. $450/yr, Zensurance Alberta benchmark)", "cost": 37.50}
+  ],
+  "startup": [
+    {"label": "Table decorations for booth (user's figure, spent)", "cost": 60},
+    {"label": "Google Play developer account (US$25 one-time, est. C$35)", "cost": 35},
+    {"label": "Broker/lawyer review of insurance summary + data agreement template (ESTIMATE)", "cost": 1000},
+    {"label": "Pilot kickoff materials and printing (ESTIMATE)", "cost": 100}
+  ],
+  "days_per_month": 21,
+  "capacity_per_day": 120,
+  "plan_per_day": 60,
+  "ramp_per_day": [0, 0, 0, 6, 6, 12, 12, 20, 30, 40, 50, 60]
+}

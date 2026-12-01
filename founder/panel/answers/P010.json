@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I like that it could help with getting people back to the office and look good in our sustainability report, but I can't put a student startup's drivers and coworkers' cars in front of legal with nothing said about insurance. Besides, we already have a free parking lot, so driving isn't really the problem for our people.",
+  "objection": "Who's liable if an employee gets hurt in a coworker's car or a Savan driver's car? If that ends up on us, a $5,000 pilot isn't worth the risk to me.",
+  "would_change_my_mind": "A written insurance and liability summary (commercial coverage on Savan drivers, a clear statement that the employer isn't liable, and screened drivers) that our legal and risk team signs off on.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

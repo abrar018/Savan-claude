@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The commute pushback is real and cleaner commute-emissions data for my ESG report would genuinely help, but we already have a free lot, and I can't take a student-venture ride service with arranged drivers to my CEO and legal as one of its first pilots. I'd put it on my watch list, not in this quarter's budget.",
+  "objection": "If Savan arranges a driver and something happens to one of our people on the way to work, who carries that liability and insurance? On top of that, it's another line item next to parking we already provide, from a company that might not be around in a year.",
+  "would_change_my_mind": "Proof of commercial insurance and driver screening, a reference from another Calgary employer that ran the pilot, and a monthly report that gives me commute emissions avoided in a format I can drop straight into our ESG report, all with a smaller pilot pool I can approve myself without going to the CEO.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The terms are honestly pretty low-risk, but I can't take a student startup with zero reference customers to leadership. If it folds mid-pilot or a ride goes wrong, it's my name on it, and my two-person team has no slack to clean up after it.",
+  "objection": "No named customer, no track record, and no sign this company exists a year from now. Who actually stands behind the liability summary and the support line if something goes sideways?",
+  "would_change_my_mind": "A named Calgary employer that ran the pilot and will take my call, plus the insurance and liability summary reviewed by an actual Alberta insurer or lawyer rather than written by Savan.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 14
+}

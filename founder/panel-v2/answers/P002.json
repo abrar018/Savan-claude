@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "need",
+  "reason": "Our lot is free, so parking savings mean nothing to me, but I have to report commute emissions and staff are grumbling about the four-day week. $1,500 that's refundable if it flops is small enough to sign off from my own facilities budget, and a monthly CO2 number I can drop into the ESG report is worth that alone.",
+  "objection": "It's a student venture. If they fold mid-pilot, or the CO2 figure is a rough guess our auditors won't accept, I've spent political capital on another perk on top of the parking we already pay for, and I'm the one explaining it to the CEO.",
+  "would_change_my_mind": "If legal comes back uneasy about the Alberta insurance summary, or Savan can't show me how the CO2 estimate is calculated, I'd drop it.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 14
+}

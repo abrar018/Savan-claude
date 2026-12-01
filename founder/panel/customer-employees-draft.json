@@ -1,0 +1,41 @@
+{
+  "business": "Savan: an employer-subsidized coworker carpool and pooled-ride commute benefit",
+  "target": "Employees of a downtown Calgary office whose employer has just offered Savan as a commute benefit, deciding whether to use it for their office days",
+  "where": "Downtown Calgary (office in the core; employees live across the city and suburbs such as Airdrie, Cochrane, Okotoks)",
+  "age": [23, 60],
+  "segments": [
+    {"name": "Solo driver paying for downtown parking", "share": 0.35, "income": [60000, 140000]},
+    {"name": "Transit rider with a long or unreliable trip", "share": 0.30, "income": [45000, 95000]},
+    {"name": "Hybrid worker, 2-3 office days a week, mixed modes", "share": 0.25, "income": [55000, 130000]},
+    {"name": "Employee without a car or reliable car", "share": 0.10, "income": [38000, 70000]}
+  ],
+  "behaviours": [
+    {"name": "Values control of their schedule", "share": 0.22, "how": "Leaves when they want, stays late without warning, hates depending on anyone else's timing."},
+    {"name": "Cost counter", "share": 0.18, "how": "Knows exactly what parking, gas and transit cost them each month and switches for a few dollars."},
+    {"name": "Private commuter", "share": 0.15, "how": "Uses the commute as alone time with a podcast or quiet; small talk with coworkers at 7:30 a.m. sounds tiring."},
+    {"name": "Social and up for trying things", "share": 0.12, "how": "Joins workplace initiatives, would happily ride with a colleague."},
+    {"name": "Reliability-first", "share": 0.15, "how": "Has been burned by a late bus or a no-show ride before; won't switch unless the way home is certain."},
+    {"name": "Green-minded", "share": 0.08, "how": "Would choose a lower-emission option if it isn't much worse."},
+    {"name": "Wait-and-see", "share": 0.10, "how": "Ignores new HR benefits until coworkers say they work."}
+  ],
+  "objections": [
+    "What happens if my ride home falls through when I work late or the driver leaves early?",
+    "I don't want to share a car with coworkers I barely know",
+    "I lose the flexibility to leave when I want",
+    "Paying $3-$7 each way still adds up; my transit pass or parking is already paid for",
+    "There probably won't be anyone who lives near me",
+    "Is the driver insured, and who is responsible if there's an accident?",
+    "A new app from a startup: will it still exist in six months?",
+    "Pickups and detours will make my commute longer"
+  ],
+  "habits": [
+    "you pay about $300-$400 a month for a downtown parkade stall",
+    "you take the CTrain plus a bus and it takes about 50 minutes each way",
+    "you are in the office Tuesday to Thursday and work from home Monday and Friday",
+    "you drop a child at daycare on the way in two mornings a week",
+    "you often stay past 5:30 when a project is due",
+    "you live in a suburb about 25-35 km from downtown",
+    "your car is old and you've been wondering whether to replace it",
+    "your company has been pushing for more office days this year"
+  ]
+}

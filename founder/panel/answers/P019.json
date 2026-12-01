@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "We've got our own free lot out here, so parking isn't costing me anything I can cut. And I'm not taking a student startup with zero reference customers to leadership. If it folds halfway through, I'm the one explaining why our employees got stranded.",
+  "objection": "No customers yet and it's a student venture. Who supports the employees if a driver doesn't show, and will Savan even be around a year from now?",
+  "would_change_my_mind": "A named Calgary employer that has run a pilot, with real ride numbers and an employee satisfaction result, plus a named support contact and a clear plan for what happens to unused credits if Savan shuts down.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

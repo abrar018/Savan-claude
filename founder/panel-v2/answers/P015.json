@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "It's $1,500 refundable, no setup fee, cancel any month, and they do the rollout for one intro email from me. With RTO pushing parking complaints, that's an easy pilot to take to my VP and an easy one to stop if it flops.",
+  "objection": "Whether enough of our people actually ride, or it becomes another benefit nobody uses. I'm also a bit wary of a student venture handling employee data and the insurance side, and how much my legal team will drag their feet on sign-off.",
+  "would_change_my_mind": "If our legal or insurance contact isn't comfortable with the Alberta liability summary, or the kickoff shows too few employees on matching routes, I'd walk away.",
+  "price_too_cheap": 1.5,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 15
+}

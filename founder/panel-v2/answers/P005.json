@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Our parking lot is already free or close to it, so 'stalls not needed' saves me nothing I can show at budget review. A $1,500 line item for a nice-to-have ESG number from a student startup won't survive the next cut.",
+  "objection": "There's no cost saving for us, and nobody has told me whether a company-paid carpool trip is a taxable benefit to the employee in Canada. I'm not going to be the one explaining a T4 surprise to staff, and my two-person team can't babysit a pilot if it goes sideways.",
+  "would_change_my_mind": "A written answer from a Canadian tax advisor that the rides aren't a taxable benefit, plus a hard dollar saving I can book, like letting us lease out or drop parking stalls we currently pay for.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 5,
+  "price_too_expensive": 8
+}

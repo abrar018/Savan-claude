@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The $5,000 pilot is small money next to what we pay per parkade stall, but I'm not putting our employees in cars arranged by a student startup with no track record until legal and our insurer sign off, and nothing here tells me who carries the liability.",
+  "objection": "If an employee gets hurt in a Savan-arranged ride on the way to the office, is that on us? I see nothing about driver vetting, commercial insurance or who is liable, and I don't want another benefit that legal slows down and then nobody uses.",
+  "would_change_my_mind": "A one-page summary of the insurance coverage and driver screening that our legal and insurance people accept, plus a reference from another Calgary employer showing real employee uptake.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 13
+}

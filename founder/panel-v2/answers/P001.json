@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The $1,500 isn't the problem, it's that I'd be putting the company's name behind coworkers driving coworkers with a student startup that has no other customers, and our legal review alone costs more time than my team of two has. A parking stall estimate isn't a cost saving I can show at budget review unless we actually give stalls back.",
+  "objection": "If someone gets hurt in a carpool we sponsored, or Savan folds halfway through, I'm the one explaining it to leadership, and nobody can tell me who else has done this with them.",
+  "would_change_my_mind": "A signed-off opinion from an Alberta insurer or lawyer that our company carries no added liability, plus one reference employer that has already run the pilot.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 14
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The commute problem is real, since I lost two hires over it this year, but I can't take a student venture with no reference customers to leadership. I'd also have to hand employee home addresses and daily locations to a startup nobody has vetted.",
+  "objection": "Employee privacy and liability. Who holds home addresses and live location data, where is it stored, who are these arranged drivers, and who is liable if something happens on a ride my company subsidized? An early-stage student company has no answer to that I can show legal or the execs.",
+  "would_change_my_mind": "A named Calgary or Saskatoon employer I can call who ran the pilot with real ride numbers, plus a written privacy and data-handling agreement (Canadian data residency, no selling of location data) and proof of driver screening and commercial insurance.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 13
+}

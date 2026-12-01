@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "other",
+  "reason": "This is for one Calgary office with an Alberta insurance summary, and we're in Saskatoon, so it doesn't fit us as written. Even if it did, a liability summary written by an early-stage student venture isn't something I could take to our insurer and legal and expect a quick yes.",
+  "objection": "If an employee gets hurt in a coworker's car on the way to work, who is liable: the driver's personal auto policy, us as the employer for promoting it, or Savan? A summary from the vendor isn't the same as our own broker and counsel signing off, and I'd also want to know what insurance Savan itself carries.",
+  "would_change_my_mind": "A Saskatchewan version where our own broker confirms in writing that sponsoring coworker carpools doesn't expose us, plus proof Savan carries its own liability coverage and named us in a contract.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 9,
+  "price_too_expensive": 14
+}

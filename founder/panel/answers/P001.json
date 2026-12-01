@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I can't take a student startup with no customers to my CFO as a new line item, and with a two-person team I have no time to babysit a pilot that might fold mid-year. I don't see a cost saving here either, only a new perk.",
+  "objection": "Who supports this when a driver doesn't show at 7 a.m. or the company disappears in six months? Then I'm the one explaining it to staff and finance, and I still can't show it saved us money.",
+  "would_change_my_mind": "A named Calgary employer reference that ran it for a few months, plus proof that it cuts something we already pay for, like parking stipends or reserved stalls, and a setup that takes my team under an hour.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

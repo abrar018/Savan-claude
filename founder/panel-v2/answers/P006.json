@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "other",
+  "reason": "My office is in Saskatoon and this pilot is for Calgary offices only, with an insurance summary written for Alberta. The parking problem is real and the terms are low-risk, but I can't take this to leadership when it doesn't cover where my people work.",
+  "objection": "Liability. An Alberta insurance summary doesn't tell me what happens under SGI in Saskatchewan if an employee is hurt in a coworker's car. Also, a student startup handling where my staff live makes me nervous, even with the data agreement.",
+  "would_change_my_mind": "A Saskatoon pilot with a written Saskatchewan insurance and liability summary that our insurer signs off on before anything starts.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

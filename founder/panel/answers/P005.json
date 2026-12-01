@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "We have our own free lot, so there's no parking cost for this to save me, and that's the only argument that gets a new line item past budget review. $5,000 that saves nothing is a perk, and I can't defend it with a two-person team that doesn't have time to run a program.",
+  "objection": "As far as I know, an employer paying part of an employee's commute is a taxable benefit in Canada, so I'd have to set up payroll reporting for a few dollars a trip. And I'd be one of the first pilots for a student venture, so I'm the one stuck with it if it folds or my people get stranded.",
+  "would_change_my_mind": "A written answer on the tax treatment (or a setup where Savan handles the T4 reporting), plus a hard cost case like lot spaces we could lease out or skip expanding, with near-zero admin on my side.",
+  "price_too_cheap": 1,
+  "price_cheap": 2,
+  "price_expensive": 4,
+  "price_too_expensive": 6
+}

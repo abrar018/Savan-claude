@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Our lot is free or close to it, so an 'estimate of stalls not needed' doesn't take a dollar off any line I control. Unless it lets me sign for fewer stalls at the lease renewal, it's $1,500 plus legal's time for a nice ESG paragraph, and that gets cut at the next budget review.",
+  "objection": "It's an estimate, not a saving. I can't hand back stalls in a lease based on an 8-week pilot run by a student startup, and I still have to get our insurance people comfortable with coworkers driving each other around.",
+  "would_change_my_mind": "If a provider could show me hard numbers from a comparable Calgary office that cut its stall count at renewal, with savings bigger than the pilot cost, I'd run it before our lease talks.",
+  "price_too_cheap": 1,
+  "price_cheap": 3,
+  "price_expensive": 7,
+  "price_too_expensive": 10
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I can't take a student startup with no reference customers to leadership, and with a team of two I don't have time to run a pilot that might fold halfway. The pricing is fine, but the risk is on my name.",
+  "objection": "Who is on the hook when a driver doesn't show up or there's an incident with our employees in the car, and will this company still exist in a year? There's no named customer, no insurance or safety details, and no support model I can point to.",
+  "would_change_my_mind": "A named comparable employer in Calgary or Saskatoon that ran the pilot with real ride numbers, plus written proof of insurance, driver screening and a support contact, and Savan running the employee rollout so my team does almost nothing.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 14
+}

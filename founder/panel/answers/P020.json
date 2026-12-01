@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The parking problem is real and the pay-per-completed-trip model is low risk on budget, but I can't put our employees in cars with drivers arranged by a student startup without our legal and insurance people signing off, and nothing here tells me who carries the liability. As one of their first pilots, we'd be the test case, and that's not a position an institution like ours takes lightly.",
+  "objection": "If an employee gets hurt in a Savan-arranged ride on their way to work, whose insurance covers it, and does it come back on us as the employer? Plus I worry it'll sit unused like our other commute benefits.",
+  "would_change_my_mind": "Written proof of commercial insurance and driver screening that our legal and risk team accepts, plus a reference from another comparable employer that ran a pilot with real uptake.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}

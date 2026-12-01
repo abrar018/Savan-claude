@@ -1,0 +1,105 @@
+{
+ "n": 20,
+ "seed": 169889,
+ "customer": {
+  "business": "Savan: an employer-funded commute benefit that matches employees into coworker carpools or pooled rides",
+  "target": "The HR, facilities or finance lead at a Calgary or Saskatoon employer of 100-2,000 office staff who would have to approve and budget a commute-benefit pilot (they spend company money, not their own)",
+  "where": "Calgary (downtown core and suburban business parks) and Saskatoon",
+  "age": [
+   30,
+   60
+  ],
+  "segments": [
+   {
+    "name": "HR / people lead at a downtown Calgary company (energy, finance or professional services) pushing return-to-office",
+    "share": 0.4,
+    "income": [
+     95000,
+     190000
+    ]
+   },
+   {
+    "name": "Facilities or workplace manager at a Calgary business-park office with its own free or cheap parking lot",
+    "share": 0.25,
+    "income": [
+     80000,
+     150000
+    ]
+   },
+   {
+    "name": "HR or operations manager at a mid-size Saskatoon employer",
+    "share": 0.2,
+    "income": [
+     75000,
+     140000
+    ]
+   },
+   {
+    "name": "Benefits or sustainability lead at a large public-sector or institutional employer (hospital, university, city, Crown corporation)",
+    "share": 0.15,
+    "income": [
+     90000,
+     160000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Needs proof first",
+    "share": 0.22,
+    "how": "Wants a named reference customer and real results before putting anything in front of leadership."
+   },
+   {
+    "name": "Budget guardian",
+    "share": 0.18,
+    "how": "Every new line item has to show a cost saving or be cut at the next budget review."
+   },
+   {
+    "name": "Risk and liability averse",
+    "share": 0.15,
+    "how": "Runs anything involving employees in vehicles past legal and insurance before saying yes."
+   },
+   {
+    "name": "Under return-to-office pressure",
+    "share": 0.15,
+    "how": "Leadership wants more office days and they need perks that make it easier without a fight."
+   },
+   {
+    "name": "ESG reporter",
+    "share": 0.1,
+    "how": "Has to report commute emissions and would value data that makes that easier."
+   },
+   {
+    "name": "Change-fatigued",
+    "share": 0.1,
+    "how": "Has rolled out three new apps this year and employees ignored two of them."
+   },
+   {
+    "name": "Early adopter",
+    "share": 0.1,
+    "how": "Likes being first with a new benefit and will run a small pilot if it is cheap and easy to stop."
+   }
+  ],
+  "objections": [
+   "Who is liable if an employee gets hurt in a coworker's car or a Savan driver's car?",
+   "Our parking is already free or paid for; what problem does this actually solve for us?",
+   "Will enough of our employees use it, or will it sit unused like other benefits?",
+   "A student startup with no customers yet: will it still exist in a year, and who supports it?",
+   "How is this treated for tax: is it a taxable benefit to the employee in Canada?",
+   "What happens when an employee gets stranded at 6 p.m. and calls HR?",
+   "We already pay for transit passes or parking; this is one more cost on top",
+   "Employee data and privacy: home addresses and daily location in a startup's app"
+  ],
+  "habits": [
+   "you renegotiate your parkade lease next year and the cost per stall has gone up",
+   "your CEO announced a four-day office week and staff pushed back about the commute",
+   "your benefits budget for next year is already set and anything new needs a business case",
+   "you lost two good hires this year who said the commute was too long",
+   "your company publishes an annual sustainability report",
+   "your parking lot is full by 9 a.m. on Tuesdays to Thursdays",
+   "you already subsidize transit passes for staff who ask",
+   "your team is two people and you have no time to run a new program"
+  ]
+ },
+ "pitch": "Savan Founding Pilot: a commute benefit for one Calgary office, run for you for 8 weeks. Employees on similar routes carpool with verified coworkers on their office days. The pilot is coworker carpool only: no hired drivers.\nYou pay $6 per completed one-way trip, from a $1,500 credit pool (250 trips). No setup fee and no monthly minimum. Cancel any month, and every unused dollar is refunded.\nNothing starts until your legal or insurance contact is satisfied. Before any ride, we give them a written summary of how insurance and liability work for coworker carpools in Alberta, and a data agreement: data stored in Canada, home addresses never shown to you or to coworkers, deletion at the end of the pilot.\nGuaranteed ride home: if an employee's ride home falls through, they take a taxi or Uber and Savan reimburses up to $40, twice per employee during the pilot. It is paid by Savan, not from your credit pool.\nSavan does the rollout: a 20-minute kickoff with your staff, hand-matching of the first riders and a named support contact during commute hours. Your team's work is one intro email.\nEvery month you get a report: rides completed, employees riding, an estimate of parking stalls not needed on office days, and CO2 avoided, ready for an ESG report.\nOur promise: if fewer than 10 of your employees have completed a ride by week 4, we end the pilot and refund everything unused.\nSavan is an early-stage company from a University of Calgary student venture program. This offer is for the first three Calgary employers that sign by March 31, 2027."
+}

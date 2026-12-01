@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The money is small and the refund terms are fair, but putting our employees in each other's cars on the say-so of a student startup with no track record is not something I can take to legal and our insurer this year. I'd watch whether one of the first three employers gets through it cleanly.",
+  "objection": "If something goes wrong in a coworker's car on the way to work, it lands on us, not on a student venture that may not exist in a year. Their own written summary of Alberta liability isn't the same as our insurer saying in writing that we're covered, and a privacy impact assessment for a new vendor holding commute and home-address data would take months on its own.",
+  "would_change_my_mind": "A written opinion from our own insurer, or a comparable public-sector employer's risk office, confirming the employer has no added liability, plus Savan carrying its own liability coverage and a reference from a pilot that's already run.",
+  "price_too_cheap": 2,
+  "price_cheap": 4,
+  "price_expensive": 9,
+  "price_too_expensive": 14
+}

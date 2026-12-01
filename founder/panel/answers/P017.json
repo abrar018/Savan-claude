@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "The $5,000 is not the problem; putting our employees in coworkers' cars and in drivers arranged by a student startup, under a program we pay for, is. Nothing here tells me who carries the insurance or the liability, and I can't take that to legal as it stands.",
+  "objection": "If an employee gets hurt in a coworker's car or a Savan driver's car on a trip we subsidized, does that land on us? I don't see commercial insurance, driver screening, or a contract that keeps the liability with Savan, and an early-stage student venture may not be around to stand behind it.",
+  "would_change_my_mind": "A written answer our legal and insurance broker sign off on: proof of commercial ride-share insurance covering both the carpools and the Savan drivers, driver background and licence checks, and a contract with indemnity that keeps liability off the employer.",
+  "price_too_cheap": 1,
+  "price_cheap": 4,
+  "price_expensive": 8,
+  "price_too_expensive": 12
+}
